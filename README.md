@@ -9,13 +9,6 @@ In my profile, you can find:
 
 Everything here is made with ❤️
 
-## Do you like my work?
-<p align="center">
-    <a href="https://www.buymeacoffee.com/ilteoood">
-        <img align="center" alt="buy-me-a-coffee" src="https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee">
-        </img>
-    </a>
-</p>
 
 ## Connect with me
 
